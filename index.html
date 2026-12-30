@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aangan Home | Home Decor in Jamshedpur</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Top Announcement -->
+  <div class="announcement">
+    A home decor studio in Jamshedpur ✳ Visit us in store
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a class="brand" href="#home">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none">
+          <path
+            d="M5 38V21C5 11.6 12.6 4 22 4s17 7.6 17 17v17H5Z"
+            stroke="currentColor"
+            stroke-width="2.3"
+          />
+          <path
+            d="M12 38V22a10 10 0 0 1 20 0v16"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </svg>
+
+        <span>Aangan <span class="brand-light">Home</span></span>
+      </a>
+
+      <button class="menu-toggle"
+              aria-label="Open navigation"
+              aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="navigation" class="navigation">
+        <a href="#collections">Collections</a>
+        <a href="#story">Our Story</a>
+        <a href="#visit">Visit Us</a>
+
+        <button class="nav-contact" data-enquire="the collection">
+          Enquire ↗
+        </button>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+      <div class="hero-copy">
+
+        <div class="eyebrow">
+          <span class="line"></span>
+          CURATED HOME DECOR
+        </div>
+
+        <h1 id="hero-title">
+          A little warmth<br>
+          for <em>every room.</em>
+        </h1>
+
+        <p id="hero-description">
+          Discover thoughtfully selected decor, lighting
+          and furniture to make your home feel truly yours.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#collections" class="button button-dark">
+            Explore Collections ↗
+          </a>
+
+          <a href="#visit" class="text-link">
+            Visit the Store →
+          </a>
+
+        </div>
+
+        <div class="slide-controls">
+          <span class="slide-count" id="slide-count">
+            01 / 03
+          </span>
+
+          <div class="slide-line"></div>
+
+          <button id="previous" class="round-button">
+            ←
+          </button>
+
+          <button id="next" class="round-button">
+            →
+          </button>
+        </div>
+
+      </div>
+
+      <div class="hero-image-wrap">
+
+        <img
+          id="hero-image"
+          src="assets/hero.jpg"
+          alt="Beautiful decorated living room"
+        >
+
+        <div class="image-caption">
+          <span class="caption-dot"></span>
+          <span id="hero-caption">The living room edit</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Collections -->
+    <section class="collections section-wrap" id="collections">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">
+            <span class="line"></span>
+            THE COLLECTIONS
+          </div>
+
+          <h2>Explore by category</h2>
+        </div>
+
+        <p>Find the finishing touches for your space.</p>
+
+      </div>
+
+      <div class="category-grid">
+
+        <!-- Lighting -->
+        <button class="category-card" data-category="Lighting">
+
+          <span class="card-image">
+            <img src="assets/lighting.jpg" alt="Decorative lamp">
+          </span>
+
+          <span class="card-label">
+            Lighting
+            <span class="card-arrow">↗</span>
+          </span>
+
+          <span class="card-description">
+            Lamps &amp; ambient lighting
+          </span>
+
+        </button>
+
+        <!-- Vases -->
+        <button class="category-card"
+                data-category="Vases &amp; accents">
+
+          <span class="card-image">
+            <img src="assets/vase.jpg" alt="Decorative vases">
+          </span>
+
+          <span class="card-label">
+            Vases &amp; accents
+            <span class="card-arrow">↗</span>
+          </span>
+
+          <span class="card-description">
+            Objects for every corner
+          </span>
+
+        </button>
+
+        <!-- Living Room -->
+        <button class="category-card" data-category="Living room">
+
+          <span class="card-image">
+            <img src="assets/sofa.jpg" alt="Green sofa">
+          </span>
+
+          <span class="card-label">
+            Living room
+            <span class="card-arrow">↗</span>
+          </span>
+
+          <span class="card-description">
+            Comfortable statement pieces
+          </span>
+
+        </button>
+
+        <!-- Chairs -->
+        <button class="category-card" data-category="Accent chairs">
+
+          <span class="card-image">
+            <img src="assets/chair.jpg" alt="Cream accent chair">
+          </span>
+
+          <span class="card-label">
+            Accent chairs
+            <span class="card-arrow">↗</span>
+          </span>
+
+          <span class="card-description">
+            A seat with character
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- About Store -->
+    <section class="story section-wrap" id="story">
+
+      <div class="story-image">
+        <img
+          src="assets/room.jpg"
+          alt="Decorated living space"
+        >
+      </div>
+
+      <div class="story-copy">
+
+        <div class="eyebrow">
+          <span class="line"></span>
+          OUR STORY
+        </div>
+
+        <h2>
+          Thoughtful pieces,<br>
+          <em>welcoming spaces.</em>
+        </h2>
+
+        <p>
+          At Aangan Home, we believe the best spaces
+          feel personal. Explore a considered collection
+          of decor and furniture for everyday living.
+        </p>
+
+        <a href="#visit" class="text-link">
+          Find us in Jamshedpur →
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Visit Store -->
+    <section class="visit section-wrap" id="visit">
+
+      <div>
+
+        <div class="eyebrow">
+          <span class="line"></span>
+          VISIT THE STORE
+        </div>
+
+        <h2>Come explore in person.</h2>
+
+        <p>Jamshedpur, Jharkhand</p>
+
+      </div>
+
+      <button class="button button-dark"
+              data-enquire="a store visit">
+        Enquire about a visit ↗
+      </button>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <span>
+      © <span id="year"></span> Aangan Home
+    </span>
+
+    <span>
+      Concept website · Jamshedpur
+    </span>
+
+  </footer>
+
+  <!-- Category Details Popup -->
+  <dialog id="detail-dialog" class="detail-dialog">
+
+    <button class="close-dialog" aria-label="Close">
+      ×
+    </button>
+
+    <img id="detail-image" src="assets/lighting.jpg" alt="">
+
+    <div class="dialog-content">
+
+      <div class="eyebrow">
+        <span class="line"></span>
+        COLLECTION
+      </div>
+
+      <h2 id="detail-title"></h2>
+
+      <p id="detail-description"></p>
+
+      <button class="button button-dark" id="detail-enquire">
+        Enquire on WhatsApp ↗
+      </button>
+
+    </div>
+
+  </dialog>
+
+  <!-- WhatsApp Enquiry Popup -->
+  <dialog id="enquiry-dialog" class="enquiry-dialog">
+
+    <button class="close-dialog" aria-label="Close">
+      ×
+    </button>
+
+    <div class="dialog-content">
+
+      <h2>Send an enquiry</h2>
+
+      <p>Edit your message and continue to WhatsApp.</p>
+
+      <label for="message">Your message</label>
+
+      <textarea id="message" rows="4"></textarea>
+
+      <a id="whatsapp-link"
+         class="button button-dark"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Open WhatsApp ↗
+
+      </a>
+
+    </div>
+
+  </dialog>
+
+</body>
+</html>
